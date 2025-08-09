@@ -1,0 +1,62 @@
+@media print {
+    body {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+        margin: 0;
+        font-family: sans-serif;
+    }
+
+    @page {
+        size: A4;
+        margin: 20mm;
+    }
+
+    .template-classic, .template-modern, .template-minimalist {
+        color: #000 !important;
+    }
+    
+    /* Classic Template Print Styles */
+    .template-classic h1, .template-classic h2, .template-classic h3 {
+        color: #000 !important;
+    }
+    .template-classic .text-muted-foreground {
+        color: #555 !important;
+    }
+     .template-classic .border-b-2 {
+        border-color: #000 !important;
+    }
+
+    /* Modern Template Print Styles */
+    .template-modern .bg-gray-700 {
+        background-color: #374151 !important;
+    }
+     .template-modern .text-white {
+        color: #fff !important;
+    }
+    .template-modern .border-white\/50 {
+        border-color: rgba(255,255,255,0.5) !important;
+    }
+    .template-modern .text-gray-800 {
+        color: #1f2937 !important;
+    }
+     .template-modern .text-gray-600 {
+        color: #4b5563 !important;
+    }
+    .template-modern .text-gray-700 {
+        color: #374151 !important;
+    }
+    .template-modern .border-gray-300 {
+        border-color: #d1d5db !important;
+    }
+
+    /* Minimalist Template Print Styles */
+    .template-minimalist {
+        font-family: 'Garamond', 'Times New Roman', serif;
+    }
+     .template-minimalist .text-gray-500 {
+        color: #6b7280 !important;
+    }
+     .template-minimalist .border-b {
+        border-color: #000 !important;
+    }
+}
